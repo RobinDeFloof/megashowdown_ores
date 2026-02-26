@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "megashowdownores:fossil_fragment"
+    },
+    "B": {
+      "item": "cobblemon:electric_gem"
+    }
+  },
+  "pattern": [
+    " B ",
+    "A A",
+    " B "
+  ],
+  "result": {
+      "count": 1,
+      "id": "cobblemon:fossilized_bird"
+    }
+ }

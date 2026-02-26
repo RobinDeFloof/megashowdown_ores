@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "megashowdownores:fossil_fragment"
+    },
+    "B": {
+      "item": "cobblemon:life_orb"
+    },
+    "C": {
+      "item": "cobblemon:rock_gem"
+    },
+    "D": {
+      "item": "cobblemon:water_gem"
+    }
+  },
+  "pattern": [
+    "ACA",
+    "DBD",
+    "ACA"
+  ],
+  "result": {
+      "count": 1,
+      "id": "cobblemon:helix_fossil"
+    }
+ }

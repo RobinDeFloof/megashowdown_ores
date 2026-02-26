@@ -1,0 +1,9 @@
+{
+    "asset_name": "zium_fragment",
+    "description": {
+        "color": "#E1DD8C",
+        "translate": "trim_material.megashowdownores.zium_fragment"
+    },
+    "ingredient": "megashowdownores:zium_fragment",
+    "item_model_index": 0.91
+}

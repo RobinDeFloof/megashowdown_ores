@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "megashowdownores:grass_tera_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "mega_showdown:grass_tera_shard"
+  }
+}

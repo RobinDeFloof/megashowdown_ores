@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:blasting",
+  "category": "blocks",
+  "cookingtime": 100,
+  "experience": 0.25,
+  "ingredient": {
+    "item": "megashowdownores:dynite_ore"
+  },
+  "result": {
+    "id": "megashowdownores:dynite"
+  }
+}

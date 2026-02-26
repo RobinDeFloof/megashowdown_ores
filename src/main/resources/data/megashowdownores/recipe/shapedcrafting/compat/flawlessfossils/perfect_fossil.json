@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "minecraft:netherite_block"
+    },
+    "C": {
+      "item": "cobblemonff:generic_fossil"
+    },
+    "B": {
+      "item": "megashowdownores:fossil_fragment"
+    }
+  },
+  "pattern": [
+    "BCB",
+    "CAC",
+    "BCB"
+  ],
+  "result": {
+      "count": 1,
+      "id": "cobblemonff:perfect_fossil"
+    }
+ }

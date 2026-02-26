@@ -1,0 +1,63 @@
+{
+  "type": "minecraft:ore",
+  "config": {
+    "discard_chance_on_air_exposure": 0.6,
+    "size": 5,
+    "targets": [
+      {
+        "state": {
+          "Name": "megashowdownores:fossil_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:tag_match",
+          "tag": "megashowdownores:dirt_replacables"
+        }
+      },
+      {
+        "state": {
+          "Name": "megashowdownores:sandy_fossil_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:tag_match",
+          "tag": "megashowdownores:sand_replacables"
+        }
+      },
+      {
+        "state": {
+          "Name": "megashowdownores:red_sandy_fossil_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:tag_match",
+          "tag": "megashowdownores:red_sand_replacables"
+        }
+      },
+      {
+        "state": {
+          "Name": "megashowdownores:soul_sandy_fossil_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:tag_match",
+          "tag": "minecraft:soul_fire_base_blocks"
+        }
+      },
+      {
+        "state": {
+          "Name": "megashowdownores:aether_fossil_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:tag_match",
+          "tag": "aether:aether_dirt"
+        }
+      },
+      {
+        "state": {
+          "Name": "megashowdownores:deepsoil_fossil_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:tag_match",
+          "tag": "megashowdownores:deepsoil_replacables"
+        }
+      }
+    ]
+  }
+}

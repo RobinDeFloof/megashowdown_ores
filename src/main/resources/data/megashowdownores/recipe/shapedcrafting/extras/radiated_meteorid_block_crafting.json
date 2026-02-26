@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "megashowdownores:mega_dust"
+    },
+    "B": {
+      "item": "mega_showdown:mega_meteorid_block"
+    }
+  },
+  "pattern": [
+    "ABA",
+    "BAB",
+    "ABA"
+  ],
+  "result": {
+      "count": 2,
+      "id": "mega_showdown:mega_meteorid_radiated_block"
+    }
+ }

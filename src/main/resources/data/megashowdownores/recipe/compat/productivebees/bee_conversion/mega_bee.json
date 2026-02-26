@@ -1,0 +1,15 @@
+{
+  "type": "productivebees:bee_conversion",
+  "source": "productivebees:diamond",
+  "result": "megashowdownores:mega",
+  "item": {
+    "item": "megashowdownores:mega_shard_block"
+  },
+  "chance": 1.0,
+  "neoforge:conditions": [
+    {
+      "type": "productivebees:bee_exists",
+      "bee": "productivebees:diamond"
+    }
+  ]
+}

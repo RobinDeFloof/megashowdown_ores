@@ -1,0 +1,9 @@
+{
+  "primaryColor": "#A88F7E",
+  "secondaryColor": "#E5E5E5",
+  "particleColor": "#8A7567",
+  "flowerTag": "megashowdownores:ores/fossil",
+  "description": "productivebees.ingredient.description.only_spawnegg",
+  "createComb": true,
+  "size": 0.7
+}

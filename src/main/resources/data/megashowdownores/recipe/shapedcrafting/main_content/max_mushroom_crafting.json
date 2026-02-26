@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "megashowdownores:dynite"
+    },
+    "B": {
+      "tag": "c:mushrooms"
+    }
+  },
+  "pattern": [
+    "AAA",
+    "ABA",
+    "AAA"
+  ],
+  "result": {
+      "count": 1,
+      "id": "mega_showdown:max_mushroom"
+    }
+ }

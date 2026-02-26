@@ -1,0 +1,26 @@
+{
+  "type": "oritech:atomic_forge",
+  "fluidInput": {
+    "amount": 0,
+    "fluid": "minecraft:empty"
+  },
+  "fluidOutputs": [],
+  "ingredients": [
+    {
+      "item": "minecraft:ancient_debris"
+    },
+    {
+      "item": "megashowdownores:dynite"
+    },
+    {
+      "item": "megashowdownores:dynite"
+    }
+  ],
+  "results": [
+    {
+      "count": 1,
+      "id": "mega_showdown:wishing_star"
+    }
+  ],
+  "time": 100
+}

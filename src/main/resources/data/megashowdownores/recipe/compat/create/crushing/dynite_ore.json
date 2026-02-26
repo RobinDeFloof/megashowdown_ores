@@ -1,0 +1,22 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "tag": "megashowdownores:ores/dynite"
+    }
+  ],
+  "processing_time": 350,
+  "results": [
+    {
+      "id": "megashowdownores:dynite"
+    },
+    {
+      "chance": 0.75,
+      "id": "megashowdownores:dynite"
+    },
+    {
+      "chance": 0.75,
+      "id": "create:experience_nugget"
+    }
+  ]
+}

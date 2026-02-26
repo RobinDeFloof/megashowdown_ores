@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:blasting",
+  "category": "blocks",
+  "cookingtime": 100,
+  "experience": 0.25,
+  "ingredient": {
+    "item": "megashowdownores:mega_ore"
+  },
+  "result": {
+    "id": "megashowdownores:mega_shard"
+  }
+}

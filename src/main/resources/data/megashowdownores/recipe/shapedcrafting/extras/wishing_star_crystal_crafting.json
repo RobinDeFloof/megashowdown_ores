@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "tag": "c:stones"
+    },
+    "B": {
+      "item": "mega_showdown:wishing_star"
+    }
+  },
+  "pattern": [
+    "AAA",
+    "ABA",
+    "AAA"
+  ],
+  "result": {
+      "count": 1,
+      "id": "mega_showdown:wishing_star_crystal"
+    }
+ }

@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "megashowdownores:zium_ore",
+    "megashowdownores:deepslate_zium_ore",
+    "megashowdownores:holystone_zium_ore",
+    "megashowdownores:depthrock_zium_ore",
+    "megashowdownores:dreadrock_zium_ore",
+    "megashowdownores:shiverstone_zium_ore"
+  ]
+}

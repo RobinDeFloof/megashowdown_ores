@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "blocks",
+  "cookingtime": 200,
+  "experience": 0.25,
+  "ingredient": {
+    "item": "megashowdownores:meteoroid_mega_ore"
+  },
+  "result": {
+    "id": "megashowdownores:mega_shard"
+  }
+}

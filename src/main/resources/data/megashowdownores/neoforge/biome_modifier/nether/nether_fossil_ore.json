@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#c:is_nether",
+  "features": "megashowdownores:ore_fossil_fragment_placed",
+  "step": "underground_ores"
+}

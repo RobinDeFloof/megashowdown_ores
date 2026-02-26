@@ -1,0 +1,26 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "tag": "megashowdownores:ores/mega"
+    }
+  ],
+  "processing_time": 350,
+  "results": [
+    {
+      "id": "megashowdownores:mega_shard"
+    },
+    {
+      "chance": 0.75,
+      "id": "megashowdownores:mega_dust"
+    },
+    {
+      "chance": 0.75,
+      "id": "create:experience_nugget"
+    },
+    {
+      "chance": 0.125,
+      "id": "minecraft:cobblestone"
+    }
+  ]
+}

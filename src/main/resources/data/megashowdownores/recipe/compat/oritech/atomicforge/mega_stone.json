@@ -1,0 +1,26 @@
+{
+  "type": "oritech:atomic_forge",
+  "fluidInput": {
+    "amount": 0,
+    "fluid": "minecraft:empty"
+  },
+  "fluidOutputs": [],
+  "ingredients": [
+    {
+      "item": "minecraft:diamond"
+    },
+    {
+      "item": "megashowdownores:mega_shard"
+    },
+    {
+      "item": "megashowdownores:mega_shard"
+    }
+  ],
+  "results": [
+    {
+      "count": 1,
+      "id": "mega_showdown:mega_stone"
+    }
+  ],
+  "time": 100
+}

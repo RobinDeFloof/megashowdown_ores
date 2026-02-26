@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "megashowdownores:electric_tera_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "mega_showdown:electric_tera_shard"
+  }
+}

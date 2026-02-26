@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "megashowdownores:fossil_ore",
+    "megashowdownores:sandy_fossil_ore",
+    "megashowdownores:red_sandy_fossil_ore",
+    "megashowdownores:soul_sandy_fossil_ore",
+    "megashowdownores:aether_fossil_ore",
+    "megashowdownores:deepsoil_fossil_ore"
+  ]
+}

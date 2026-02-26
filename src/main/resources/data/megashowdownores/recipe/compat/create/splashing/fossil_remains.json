@@ -1,0 +1,33 @@
+{
+  "type": "create:splashing",
+  "ingredients": [
+    {
+      "tag": "megashowdownores:ores/fossil"
+    }
+  ],
+  "results": [
+    {
+      "id": "megashowdownores:fossil_fragment"
+    },
+    {
+      "chance": 0.80,
+      "id": "megashowdownores:fossil_fragment"
+    },
+    {
+      "chance": 0.5,
+      "id": "megashowdownores:fossil_fragment"
+    },
+    {
+      "chance": 0.25,
+      "id": "megashowdownores:fossil_fragment"
+    },
+    {
+      "chance": 0.1,
+      "id": "megashowdownores:fossil_fragment"
+    },
+    {
+      "chance": 0.05,
+      "id": "megashowdownores:fossil_fragment"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "megashowdownores:dynite_ore",
+    "megashowdownores:deepslate_dynite_ore",
+    "megashowdownores:holystone_dynite_ore",
+    "megashowdownores:depthrock_dynite_ore",
+    "megashowdownores:dreadrock_dynite_ore",
+    "megashowdownores:shiverstone_dynite_ore"
+  ]
+}

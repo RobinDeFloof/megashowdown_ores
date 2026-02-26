@@ -1,0 +1,10 @@
+{
+  "primaryColor": "#FD9BF2",
+  "secondaryColor": "#FCC6F6",
+  "particleColor": "#D6AFD1",
+  "renderer": "default_crystal",
+  "flowerBlock": "megashowdownores:mega_shard_block",
+  "description": "productivebees.ingredient.description.only_spawnegg",
+  "createComb": true,
+  "size": 0.5
+}

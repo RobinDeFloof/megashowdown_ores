@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:blasting",
+  "category": "blocks",
+  "cookingtime": 200,
+  "experience": 0.25,
+  "ingredient": {
+    "item": "megashowdownores:zium_ore"
+  },
+  "result": {
+    "id": "megashowdownores:zium_fragment"
+  }
+}

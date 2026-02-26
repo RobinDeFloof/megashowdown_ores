@@ -1,0 +1,9 @@
+{
+    "asset_name": "mega_shard",
+    "description": {
+        "color": "#FCC6F6",
+        "translate": "trim_material.megashowdownores.mega_shard"
+    },
+    "ingredient": "megashowdownores:mega_shard",
+    "item_model_index": 0.89
+}

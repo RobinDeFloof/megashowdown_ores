@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "up": "megashowdownores:block/mega_shard_block_top",
+    "down": "megashowdownores:block/mega_shard_block_bottom",
+    "north": "megashowdownores:block/mega_shard_block_side",
+    "east": "megashowdownores:block/mega_shard_block_side",
+    "south": "megashowdownores:block/mega_shard_block_side",
+    "west": "megashowdownores:block/mega_shard_block_side",
+    "particle": "megashowdownores:block/mega_shard_block_side"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "megashowdownores:fossil_fragment"
+    },
+    "B": {
+      "item": "cobblemon:life_orb"
+    },
+    "C": {
+      "item": "cobblemon:rock_gem"
+    },
+    "D": {
+      "item": "cobblemon:water_gem"
+    }
+  },
+  "pattern": [
+    "CAD",
+    "ABA",
+    "DAC"
+  ],
+  "result": {
+      "count": 1,
+      "id": "cobblemon:dome_fossil"
+    }
+ }

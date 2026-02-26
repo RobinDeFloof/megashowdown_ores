@@ -1,0 +1,19 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "mega_showdown:mega_meteorid_block"
+    }
+  ],
+  "processing_time": 350,
+  "results": [
+    {
+      "chance": 0.15,
+      "id": "megashowdownores:mega_shard"
+    },
+    {
+      "chance": 0.5,
+      "id": "megashowdownores:mega_dust"
+    }
+  ]
+}

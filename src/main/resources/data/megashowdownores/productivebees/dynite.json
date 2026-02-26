@@ -1,0 +1,10 @@
+{
+  "primaryColor": "#94304E",
+  "secondaryColor": "#FF7995",
+  "particleColor": "#9A2F4F",
+  "renderer": "default_crystal",
+  "flowerBlock": "megashowdownores:dynite_block",
+  "description": "productivebees.ingredient.description.only_spawnegg",
+  "createComb": true,
+  "size": 1.5
+}

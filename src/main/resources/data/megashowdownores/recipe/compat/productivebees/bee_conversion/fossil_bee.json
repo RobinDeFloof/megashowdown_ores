@@ -1,0 +1,15 @@
+{
+  "type": "productivebees:bee_conversion",
+  "source": "productivebees:netherite",
+  "result": "megashowdownores:fossil",
+  "item": {
+    "item": "megashowdownores:fossil_fragment"
+  },
+  "chance": 1.0,
+  "neoforge:conditions": [
+    {
+      "type": "productivebees:bee_exists",
+      "bee": "productivebees:netherite"
+    }
+  ]
+}

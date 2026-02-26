@@ -1,0 +1,10 @@
+{
+  "primaryColor": "#E1DD8C",
+  "secondaryColor": "#ADAA6C",
+  "particleColor": "#868453",
+  "renderer": "default_crystal",
+  "flowerBlock": "megashowdownores:zium_fragment_block",
+  "description": "productivebees.ingredient.description.only_spawnegg",
+  "createComb": true,
+  "size": 1
+}

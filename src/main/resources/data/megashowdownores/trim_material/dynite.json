@@ -1,0 +1,9 @@
+{
+    "asset_name": "dynite",
+    "description": {
+        "color": "#FF0061",
+        "translate": "trim_material.megashowdownores.dynite"
+    },
+    "ingredient": "megashowdownores:dynite",
+    "item_model_index": 0.90
+}

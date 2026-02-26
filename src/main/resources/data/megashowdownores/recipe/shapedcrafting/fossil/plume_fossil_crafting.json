@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "megashowdownores:fossil_fragment"
+    },
+    "B": {
+      "item": "cobblemon:life_orb"
+    },
+    "C": {
+      "item": "cobblemon:flying_gem"
+    },
+    "D": {
+      "item": "cobblemon:rock_gem"
+    }
+  },
+  "pattern": [
+    "ACA",
+    "DBD",
+    "ACA"
+  ],
+  "result": {
+      "count": 1,
+      "id": "cobblemon:plume_fossil"
+    }
+ }

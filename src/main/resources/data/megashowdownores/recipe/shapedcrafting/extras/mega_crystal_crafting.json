@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "mega_showdown:mega_meteorid_block"
+    },
+    "B": {
+      "item": "mega_showdown:mega_meteorid_radiated_block"
+    },
+    "C": {
+      "item": "mega_showdown:mega_stone"
+    },
+    "D": {
+      "item": "megashowdownores:mega_shard"
+    }
+  },
+  "pattern": [
+    "DCD",
+    "DAD",
+    "ABA"
+  ],
+  "result": {
+      "count": 1,
+      "id": "mega_showdown:mega_stone_crystal"
+    }
+ }

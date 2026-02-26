@@ -1,0 +1,22 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "megashowdownores:mega_shard"
+    }
+  ],
+  "processing_time": 350,
+  "results": [
+    {
+      "id": "megashowdownores:mega_dust"
+    },
+    {
+      "chance": 0.7,
+      "id": "megashowdownores:mega_dust"
+    },
+    {
+      "chance": 0.01,
+      "id": "megashowdownores:mega_shard"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "itemGroup.megashowdownores": "Mega Showdown Ores",
+
+  "item.megashowdownores.mega_shard": "Mega Shard",
+  "item.megashowdownores.mega_dust": "Mega Dust",
+  "item.megashowdownores.max_meteor_shard": "Max Meteor Shard (Deprecated)",
+  "item.megashowdownores.dynite": "Dynite",
+  "item.megashowdownores.zium_fragment": "Zium Fragment",
+  "item.megashowdownores.fossil_fragment": "Fossil Remains",
+
+  "block.megashowdownores.mega_shard_block": "Block of Mega Shard",
+  "block.megashowdownores.meteor_shard_block": "Block of Max Meteor (Deprecated)",
+  "block.megashowdownores.dynite_block": "Block of Dynite",
+  "block.megashowdownores.zium_fragment_block": "Block of Zium",
+
+  "block.megashowdownores.normal_tera_block": "Tera Block (Normal)",
+  "block.megashowdownores.fire_tera_block": "Tera Block (Fire)",
+  "block.megashowdownores.water_tera_block": "Tera Block (Water)",
+  "block.megashowdownores.grass_tera_block": "Tera Block (Grass)",
+  "block.megashowdownores.electric_tera_block": "Tera Block (Electric)",
+  "block.megashowdownores.ice_tera_block": "Tera Block (Ice)",
+  "block.megashowdownores.fighting_tera_block": "Tera Block (Fighting)",
+  "block.megashowdownores.poison_tera_block": "Tera Block (Poison)",
+  "block.megashowdownores.ground_tera_block": "Tera Block (Ground)",
+  "block.megashowdownores.flying_tera_block": "Tera Block (Flying)",
+  "block.megashowdownores.psychic_tera_block": "Tera Block (Psychic)",
+  "block.megashowdownores.bug_tera_block": "Tera Block (Bug)",
+  "block.megashowdownores.rock_tera_block": "Tera Block (Rock)",
+  "block.megashowdownores.ghost_tera_block": "Tera Block (Ghost)",
+  "block.megashowdownores.dragon_tera_block": "Tera Block (Dragon)",
+  "block.megashowdownores.dark_tera_block": "Tera Block (Dark)",
+  "block.megashowdownores.steel_tera_block": "Tera Block (Steel)",
+  "block.megashowdownores.fairy_tera_block": "Tera Block (Fairy)",
+  "block.megashowdownores.stellar_tera_block": "Tera Block (Stellar)",
+
+  "block.megashowdownores.mega_ore": "Mega Ore",
+  "block.megashowdownores.max_meteor_ore": "Max Meteor Ore (Deprecated)",
+  "block.megashowdownores.dynite_ore": "Dynite Ore",
+  "block.megashowdownores.zium_ore": "Zium Ore",
+
+  "block.megashowdownores.deepslate_mega_ore": "Deepslate Mega Ore",
+  "block.megashowdownores.deepslate_max_meteor_ore": "Deepslate Max Meteor Ore (Deprecated)",
+  "block.megashowdownores.deepslate_dynite_ore": "Deepslate Dynite Ore",
+  "block.megashowdownores.deepslate_zium_ore": "Deepslate Zium Ore",
+
+  "block.megashowdownores.meteoroid_mega_ore": "Meteoroid Mega Ore",
+
+  "block.megashowdownores.holystone_mega_ore": "Holystone Mega Ore",
+  "block.megashowdownores.holystone_dynite_ore": "Holystone Dynite Ore",
+  "block.megashowdownores.holystone_zium_ore": "Holystone Zium Ore",
+
+  "block.megashowdownores.depthrock_mega_ore": "Depthrock Mega Ore",
+  "block.megashowdownores.depthrock_dynite_ore": "Depthrock Dynite Ore",
+  "block.megashowdownores.depthrock_zium_ore": "Depthrock Zium Ore",
+
+  "block.megashowdownores.dreadrock_mega_ore": "Dreadrock Mega Ore",
+  "block.megashowdownores.dreadrock_dynite_ore": "Dreadrock Dynite Ore",
+  "block.megashowdownores.dreadrock_zium_ore": "Dreadrock Zium Ore",
+
+  "block.megashowdownores.shiverstone_mega_ore": "Shiverstone Mega Ore",
+  "block.megashowdownores.shiverstone_dynite_ore": "Shiverstone Dynite Ore",
+  "block.megashowdownores.shiverstone_zium_ore": "Shiverstone Zium Ore",
+
+  "block.megashowdownores.fossil_ore": "Dirt Fossil Ore",
+  "block.megashowdownores.sandy_fossil_ore": "Sandy Fossil Ore",
+  "block.megashowdownores.red_sandy_fossil_ore": "Red Sandy Fossil Ore",
+  "block.megashowdownores.soul_sandy_fossil_ore": "Soul Sandy Fossil Ore",
+  "block.megashowdownores.aether_fossil_ore": "Aether Fossil Ore",
+  "block.megashowdownores.deepsoil_fossil_ore": "Deepsoil Fossil Ore",
+
+  "megashowdownores.configuration.title": "(Cobblemon:MSD Add-on) Mega Ore Configs",
+  "megashowdownores.configuration.section.megashowdownores.common.toml": "(Cobblemon:MSD Add-on) Mega Ore Configs",
+  "megashowdownores.configuration.section.megashowdownores.common.toml.title": "(Cobblemon:MSD Add-on) Mega Ore Configs",
+  "megashowdownores.configuration.items": "Item List",
+  "megashowdownores.configuration.logDirtBlock": "Log Dirt Block",
+  "megashowdownores.configuration.magicNumberIntroduction": "Magic Number Text",
+  "megashowdownores.configuration.magicNumber": "Magic Number",
+
+  "trim_material.megashowdownores.mega_shard": "Mega Shard",
+  "trim_material.megashowdownores.dynite": "Dynite",
+  "trim_material.megashowdownores.zium_fragment": "Zium Fragment",
+
+  "entity.productivebees.mega_bee": "Mega Bee",
+  "entity.productivebees.dynite_bee": "Dynite Bee",
+  "entity.productivebees.zium_bee": "Zium Bee",
+  "entity.productivebees.fossil_bee": "Fossil Bee"
+}

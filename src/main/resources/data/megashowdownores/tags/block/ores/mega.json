@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "megashowdownores:mega_ore",
+    "megashowdownores:deepslate_mega_ore",
+    "megashowdownores:meteoroid_mega_ore",
+    "megashowdownores:holystone_mega_ore",
+    "megashowdownores:depthrock_mega_ore",
+    "megashowdownores:dreadrock_mega_ore",
+    "megashowdownores:shiverstone_mega_ore"
+  ]
+}

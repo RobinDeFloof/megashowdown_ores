@@ -1,0 +1,63 @@
+{
+  "type": "minecraft:ore",
+  "config": {
+    "discard_chance_on_air_exposure": 0.3,
+    "size": 5,
+    "targets": [
+      {
+        "state": {
+          "Name": "megashowdownores:dynite_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:tag_match",
+          "tag": "minecraft:stone_ore_replaceables"
+        }
+      },
+      {
+        "state": {
+          "Name": "megashowdownores:deepslate_dynite_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:tag_match",
+          "tag": "minecraft:deepslate_ore_replaceables"
+        }
+      },
+      {
+        "state": {
+          "Name": "megashowdownores:holystone_dynite_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:tag_match",
+          "tag": "aether:holystone_ore_replaceables"
+        }
+      },
+      {
+        "state": {
+          "Name": "megashowdownores:dreadrock_dynite_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:tag_match",
+          "tag": "undergarden:dreadrock_ore_replaceables"
+        }
+      },
+      {
+        "state": {
+          "Name": "megashowdownores:depthrock_dynite_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:tag_match",
+          "tag": "undergarden:depthrock_ore_replaceables"
+        }
+      },
+      {
+        "state": {
+          "Name": "megashowdownores:shiverstone_dynite_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:tag_match",
+          "tag": "undergarden:shiverstone_ore_replaceables"
+        }
+      }
+    ]
+  }
+}

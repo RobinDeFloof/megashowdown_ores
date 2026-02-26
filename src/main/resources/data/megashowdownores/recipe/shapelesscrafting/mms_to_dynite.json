@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "megashowdownores:max_meteor_shard"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "megashowdownores:dynite"
+  }
+}

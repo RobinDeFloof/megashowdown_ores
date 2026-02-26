@@ -1,0 +1,19 @@
+{
+  "type": "powah:energizing",
+  "energy": 500000,
+  "ingredients": [
+    {
+      "item": "megashowdownores:mega_shard_block"
+    },
+    {
+      "item": "megashowdownores:mega_shard_block"
+    },
+    {
+      "item": "minecraft:diamond"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "mega_showdown:mega_stone"
+  }
+}
