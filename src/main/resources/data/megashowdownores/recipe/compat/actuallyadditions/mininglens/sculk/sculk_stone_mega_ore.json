@@ -1,0 +1,11 @@
+{
+  "type": "actuallyadditions:mining_lens",
+  "ingredient": {
+    "item": "deeperdarker:sculk_stone"
+  },
+  "result": {
+    "count": 1,
+    "id": "megashowdownores:sculk_stone_mega_ore"
+  },
+  "weight": 125
+}
