@@ -1,0 +1,11 @@
+{
+  "type": "actuallyadditions:mining_lens",
+  "ingredient": {
+    "item": "undergarden:depthrock"
+  },
+  "result": {
+    "count": 1,
+    "id": "megashowdownores:depthrock_mega_ore"
+  },
+  "weight": 125
+}

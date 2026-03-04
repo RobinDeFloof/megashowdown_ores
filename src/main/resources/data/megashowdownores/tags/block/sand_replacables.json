@@ -2,6 +2,8 @@
   "replace": false,
   "values": [
     "minecraft:sand",
-    "minecraft:sandstone"
+    "minecraft:sandstone",
+    "tropicraft:purified_sand",
+    "tropicraft:mineral_sand"
   ]
 }

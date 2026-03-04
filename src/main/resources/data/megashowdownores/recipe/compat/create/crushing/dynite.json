@@ -1,0 +1,22 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "megashowdownores:dynite"
+    }
+  ],
+  "processing_time": 350,
+  "results": [
+    {
+      "id": "megashowdownores:dynite_dust"
+    },
+    {
+      "chance": 0.7,
+      "id": "megashowdownores:dynite_dust"
+    },
+    {
+      "chance": 0.01,
+      "id": "megashowdownores:dynite"
+    }
+  ]
+}

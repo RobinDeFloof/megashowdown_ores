@@ -2,35 +2,23 @@ package com.robinfloof.megashowdownores;
 
 import com.robinfloof.megashowdownores.block.ModBlocks;
 import com.robinfloof.megashowdownores.item.ModItems;
+import net.minecraft.world.level.block.state.BlockState;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
 
-import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
-import net.minecraft.world.food.FoodProperties;
-import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.CreativeModeTabs;
-import net.minecraft.world.item.Item;
-import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.Blocks;
-import net.minecraft.world.level.block.state.BlockBehaviour;
-import net.minecraft.world.level.material.MapColor;
-import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.Mod;
-import net.neoforged.fml.config.ModConfig;
 import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.neoforged.neoforge.common.NeoForge;
-import net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent;
 import net.neoforged.neoforge.event.server.ServerStartingEvent;
-import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredHolder;
-import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
 // The value here should match an entry in the META-INF/neoforge.mods.toml file
@@ -48,16 +36,19 @@ public class CobblemonMSDAddonMegaOre {
     public static final DeferredRegister<CreativeModeTab> CREATIVE_MODE_TABS = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, MODID);
 
     // Creates a creative tab with the id "megashowdownores:example_tab" for the example item, that is placed after the combat tab
-    public static final DeferredHolder<CreativeModeTab, CreativeModeTab> MEGA_ORES = CREATIVE_MODE_TABS.register("mega_ores", () -> CreativeModeTab.builder()
-            .title(Component.translatable("itemGroup.megashowdownores")) //The language key for the title of your CreativeModeTab
+    public static final DeferredHolder<CreativeModeTab, CreativeModeTab> MSDORES_ITEMS = CREATIVE_MODE_TABS.register("msdores_items", () -> CreativeModeTab.builder()
+            .title(Component.translatable("itemGroup.msdores_items")) //The language key for the title of your CreativeModeTab
             .withTabsBefore(CreativeModeTabs.COMBAT)
             .icon(() -> ModItems.megashard.get().getDefaultInstance())
             .displayItems((parameters, output) -> {
                 output.accept(ModItems.megashard.get());
-                output.accept(ModItems.megadust.get());
                 output.accept(ModItems.dynite.get());
                 output.accept(ModItems.ziumframent.get());
                 output.accept(ModItems.fossilfragment.get());
+
+                output.accept(ModItems.megadust.get());
+                output.accept(ModItems.dynitedust.get());
+                output.accept(ModItems.ziumdust.get());
 
                 output.accept(ModBlocks.megashardblock.get());
                 output.accept(ModBlocks.dyniteblock.get());
@@ -82,7 +73,13 @@ public class CobblemonMSDAddonMegaOre {
                 output.accept(ModBlocks.steelterablock.get());
                 output.accept(ModBlocks.fairyterablock.get());
                 output.accept(ModBlocks.stellarterablock.get());
+            }).build());
 
+    public static final DeferredHolder<CreativeModeTab, CreativeModeTab> MSDORES_ORES = CREATIVE_MODE_TABS.register("msdores_ores", () -> CreativeModeTab.builder()
+            .title(Component.translatable("itemGroup.msdores_ores")) //The language key for the title of your CreativeModeTab
+            .withTabsBefore(CreativeModeTabs.COMBAT)
+            .icon(() -> ModBlocks.megaore.get().asItem().getDefaultInstance())
+            .displayItems((parameters, output) -> {
                 output.accept(ModBlocks.megaore.get());
                 output.accept(ModBlocks.dyniteore.get());
                 output.accept(ModBlocks.ziumore.get());
@@ -108,6 +105,14 @@ public class CobblemonMSDAddonMegaOre {
                 output.accept(ModBlocks.shiverstonemegaore.get());
                 output.accept(ModBlocks.shiverstonedyniteore.get());
                 output.accept(ModBlocks.shiverstoneziumore.get());
+
+                output.accept(ModBlocks.gloomslatemegaore.get());
+                output.accept(ModBlocks.gloomslatedyniteore.get());
+                output.accept(ModBlocks.gloomslateziumore.get());
+
+                output.accept(ModBlocks.sculkstonemegaore.get());
+                output.accept(ModBlocks.sculkstonedyniteore.get());
+                output.accept(ModBlocks.sculkstoneziumore.get());
 
                 output.accept(ModBlocks.fossilore.get());
                 output.accept(ModBlocks.sandyfossilore.get());

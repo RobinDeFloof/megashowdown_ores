@@ -12,15 +12,11 @@
     },
     {
       "chance": 0.75,
-      "id": "megashowdownores:zium_fragment"
+      "id": "megashowdownores:zium_dust"
     },
     {
       "chance": 0.75,
       "id": "create:experience_nugget"
-    },
-    {
-      "chance": 0.125,
-      "id": "minecraft:cobblestone"
     }
   ]
 }

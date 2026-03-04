@@ -1,0 +1,26 @@
+{
+  "type": "oritech:atomic_forge",
+  "fluidInput": {
+    "amount": 0,
+    "fluid": "minecraft:empty"
+  },
+  "fluidOutputs": [],
+  "ingredients": [
+    {
+      "item": "minecraft:emerald"
+    },
+    {
+      "item": "megashowdownores:zium_fragment"
+    },
+    {
+      "item": "megashowdownores:zium_fragment"
+    }
+  ],
+  "results": [
+    {
+      "count": 1,
+      "id": "mega_showdown:sparkling_stone_dark"
+    }
+  ],
+  "time": 100
+}

@@ -1,0 +1,21 @@
+{
+  "type": "actuallyadditions:crushing",
+  "ingredient": {
+    "item": "megashowdownores:zium_fragment"
+  },
+  "result": [
+    {
+      "result": {
+        "count": 1,
+        "id": "megashowdownores:zium_dust"
+      }
+    },
+    {
+      "chance": 0.1,
+      "result": {
+        "count": 1,
+        "id": "megashowdownores:zium_dust"
+      }
+    }
+  ]
+}

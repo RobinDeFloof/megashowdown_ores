@@ -1,0 +1,21 @@
+{
+  "type": "actuallyadditions:crushing",
+  "ingredient": {
+    "item": "megashowdownores:dynite"
+  },
+  "result": [
+    {
+      "result": {
+        "count": 1,
+        "id": "megashowdownores:dynite_dust"
+      }
+    },
+    {
+      "chance": 0.1,
+      "result": {
+        "count": 1,
+        "id": "megashowdownores:dynite_dust"
+      }
+    }
+  ]
+}

@@ -1,6 +1,8 @@
 {
   "replace": false,
   "values": [
-    "megashowdownores:mega_dust"
+    "megashowdownores:mega_dust",
+    "megashowdownores:dynite_dust",
+    "megashowdownores:zium_dust"
   ]
 }

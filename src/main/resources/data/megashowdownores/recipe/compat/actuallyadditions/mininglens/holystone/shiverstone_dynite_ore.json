@@ -1,0 +1,11 @@
+{
+  "type": "actuallyadditions:mining_lens",
+  "ingredient": {
+    "item": "aether:holystone"
+  },
+  "result": {
+    "count": 1,
+    "id": "megashowdownores:holystone_dynite_ore"
+  },
+  "weight": 125
+}

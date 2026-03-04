@@ -1,0 +1,19 @@
+{
+  "type": "powah:energizing",
+  "energy": 500000,
+  "ingredients": [
+    {
+      "item": "megashowdownores:zium_fragment_block"
+    },
+    {
+      "item": "megashowdownores:zium_fragment_block"
+    },
+    {
+      "item": "minecraft:diamond"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "mega_showdown:sparkling_stone_light"
+  }
+}

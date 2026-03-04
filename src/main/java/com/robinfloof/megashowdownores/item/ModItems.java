@@ -16,8 +16,12 @@ public class ModItems {
 
     public static final DeferredItem<Item> dynite = ITEMS.register("dynite",
             ()-> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> dynitedust = ITEMS.register("dynite_dust",
+            ()-> new Item(new Item.Properties()));
 
     public static final DeferredItem<Item> ziumframent = ITEMS.register("zium_fragment",
+            ()-> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> ziumdust = ITEMS.register("zium_dust",
             ()-> new Item(new Item.Properties()));
 
     public static final DeferredItem<Item> fossilfragment = ITEMS.register("fossil_fragment",

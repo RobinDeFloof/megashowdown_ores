@@ -1,0 +1,22 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "megashowdownores:zium_fragment"
+    }
+  ],
+  "processing_time": 350,
+  "results": [
+    {
+      "id": "megashowdownores:zium_dust"
+    },
+    {
+      "chance": 0.7,
+      "id": "megashowdownores:zium_dust"
+    },
+    {
+      "chance": 0.01,
+      "id": "megashowdownores:zium_fragment"
+    }
+  ]
+}

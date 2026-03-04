@@ -1,0 +1,13 @@
+{
+  "type": "powah:energizing",
+  "energy": 2500,
+  "ingredients": [
+    {
+      "item": "megashowdownores:dynite_dust"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "megashowdownores:dynite"
+  }
+}

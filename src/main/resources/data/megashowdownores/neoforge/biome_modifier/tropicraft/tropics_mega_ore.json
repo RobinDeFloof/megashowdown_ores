@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#megashowdownores:tropic_gen",
+  "features": "megashowdownores:ore_mega_shard_placed",
+  "step": "underground_ores"
+}

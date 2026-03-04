@@ -1,12 +1,16 @@
 {
-  "itemGroup.megashowdownores": "Mega Showdown Ores",
+  "itemGroup.msdores_items": "MSD Ores: Items",
+  "itemGroup.msdores_ores": "MSD Ores: Ores",
 
   "item.megashowdownores.mega_shard": "Mega Shard",
-  "item.megashowdownores.mega_dust": "Mega Dust",
   "item.megashowdownores.max_meteor_shard": "Max Meteor Shard (Deprecated)",
   "item.megashowdownores.dynite": "Dynite",
   "item.megashowdownores.zium_fragment": "Zium Fragment",
   "item.megashowdownores.fossil_fragment": "Fossil Remains",
+
+  "item.megashowdownores.mega_dust": "Mega Dust",
+  "item.megashowdownores.dynite_dust": "Dynite Dust",
+  "item.megashowdownores.zium_dust": "Zium Dust",
 
   "block.megashowdownores.mega_shard_block": "Block of Mega Shard",
   "block.megashowdownores.meteor_shard_block": "Block of Max Meteor (Deprecated)",
@@ -57,9 +61,17 @@
   "block.megashowdownores.dreadrock_dynite_ore": "Dreadrock Dynite Ore",
   "block.megashowdownores.dreadrock_zium_ore": "Dreadrock Zium Ore",
 
-  "block.megashowdownores.shiverstone_mega_ore": "Shiverstone Mega Ore",
-  "block.megashowdownores.shiverstone_dynite_ore": "Shiverstone Dynite Ore",
-  "block.megashowdownores.shiverstone_zium_ore": "Shiverstone Zium Ore",
+  "block.megashowdownores.shiverstone_mega_ore": "Gloomslate Mega Ore",
+  "block.megashowdownores.shiverstone_dynite_ore": "Gloomslate Dynite Ore",
+  "block.megashowdownores.shiverstone_zium_ore": "Gloomslate Zium Ore",
+
+  "block.megashowdownores.gloomslate_mega_ore": "Sculk Stone Mega Ore",
+  "block.megashowdownores.gloomslate_dynite_ore": "Sculk Stone Dynite Ore",
+  "block.megashowdownores.gloomslate_zium_ore": "Sculk Stone Zium Ore",
+
+  "block.megashowdownores.sculk_stone_mega_ore": "Shiverstone Mega Ore",
+  "block.megashowdownores.sculk_stone_dynite_ore": "Shiverstone Dynite Ore",
+  "block.megashowdownores.sculk_stone_zium_ore": "Shiverstone Zium Ore",
 
   "block.megashowdownores.fossil_ore": "Dirt Fossil Ore",
   "block.megashowdownores.sandy_fossil_ore": "Sandy Fossil Ore",
@@ -71,10 +83,6 @@
   "megashowdownores.configuration.title": "(Cobblemon:MSD Add-on) Mega Ore Configs",
   "megashowdownores.configuration.section.megashowdownores.common.toml": "(Cobblemon:MSD Add-on) Mega Ore Configs",
   "megashowdownores.configuration.section.megashowdownores.common.toml.title": "(Cobblemon:MSD Add-on) Mega Ore Configs",
-  "megashowdownores.configuration.items": "Item List",
-  "megashowdownores.configuration.logDirtBlock": "Log Dirt Block",
-  "megashowdownores.configuration.magicNumberIntroduction": "Magic Number Text",
-  "megashowdownores.configuration.magicNumber": "Magic Number",
 
   "trim_material.megashowdownores.mega_shard": "Mega Shard",
   "trim_material.megashowdownores.dynite": "Dynite",

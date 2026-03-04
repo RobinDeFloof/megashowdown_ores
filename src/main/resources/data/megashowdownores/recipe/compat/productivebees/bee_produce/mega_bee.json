@@ -9,7 +9,8 @@
           "productivebees:bee_type": "megashowdownores:mega"
         },
         "items": "productivebees:configurable_honeycomb"
-      }
+      },
+      "chance": 0.2
     },
     {
       "item": {

@@ -1,0 +1,20 @@
+{
+  "type": "oritech:grinder",
+  "fluidInput": {
+    "amount": 0,
+    "fluid": "minecraft:empty"
+  },
+  "fluidOutputs": [],
+  "ingredients": [
+    {
+      "item": "megashowdownores:mega_shard"
+    }
+  ],
+  "results": [
+    {
+      "count": 1,
+      "id": "megashowdownores:mega_dust"
+    }
+  ],
+  "time": 120
+}

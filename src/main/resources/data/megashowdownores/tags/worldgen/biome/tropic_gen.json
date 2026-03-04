@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "tropicraft:tropics",
+    "tropicraft:tropical_peaks",
+    "tropicraft:river",
+    "tropicraft:rainforest",
+    "tropicraft:overgrown_mangroves",
+    "tropicraft:osa_rainforest",
+    "tropicraft:ocean",
+    "tropicraft:mangroves",
+    "tropicraft:kelp_forest",
+    "tropicraft:beach",
+    "tropicraft:bamboo_rainforest"
+  ]
+}
