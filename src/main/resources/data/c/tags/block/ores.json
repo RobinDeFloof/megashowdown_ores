@@ -32,6 +32,12 @@
     "megashowdownores:red_sandy_fossil_ore",
     "megashowdownores:soul_sandy_fossil_ore",
     "megashowdownores:aether_fossil_ore",
-    "megashowdownores:deepsoil_fossil_ore"
+    "megashowdownores:deepsoil_fossil_ore",
+    "megashowdownores:gloomslate_dynite_ore",
+    "megashowdownores:sculk_stone_dynite_ore",
+    "megashowdownores:gloomslate_mega_ore",
+    "megashowdownores:sculk_stone_mega_ore",
+    "megashowdownores:gloomslate_zium_ore",
+    "megashowdownores:sculk_stone_zium_ore"
   ]
 }

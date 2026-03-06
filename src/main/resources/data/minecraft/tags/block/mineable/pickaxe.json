@@ -57,6 +57,12 @@
     "megashowdownores:stellar_tera_block",
     "megashowdownores:meteor_shard_block",
     "megashowdownores:max_meteor_ore",
-    "megashowdownores:deepslate_max_meteor_ore"
+    "megashowdownores:deepslate_max_meteor_ore",
+    "megashowdownores:gloomslate_dynite_ore",
+    "megashowdownores:sculk_stone_dynite_ore",
+    "megashowdownores:gloomslate_mega_ore",
+    "megashowdownores:sculk_stone_mega_ore",
+    "megashowdownores:gloomslate_zium_ore",
+    "megashowdownores:sculk_stone_zium_ore"
   ]
 }
